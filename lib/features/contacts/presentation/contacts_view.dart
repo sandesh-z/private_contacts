@@ -1,5 +1,5 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:private_contacts/contact_item_view.dart';
+import 'package:private_contacts/features/contacts/presentation/contact_item_view.dart';
 
 class ContactsView extends StatefulWidget {
   const new({super.key});
